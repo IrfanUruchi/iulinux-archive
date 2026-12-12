@@ -1,19 +1,19 @@
 Architectures: amd64
 Codename: resolute-alpha
 Components: main
-Date: Thu, 26 Nov 2026 14:40:00 +0000
+Date: Sat, 12 Dec 2026 14:14:51 +0000
 Label: IULinux
 Origin: IULinux
 Suite: alpha
 MD5Sum:
- 7a029e7d878e663a8af53bca2f4b7edd             5989 main/binary-amd64/Packages
- 43f01040a724d02639e820e6dcc3c5b2             2665 main/binary-amd64/Packages.gz
+ d53df46dba475df1db8c63e256a832fb             6025 main/binary-amd64/Packages
+ 38b41be52e86acfecba97d17a8cc8933             2666 main/binary-amd64/Packages.gz
 SHA1:
- 54200ec1e93920a955a54cc84106c2fdbabc00c9             5989 main/binary-amd64/Packages
- a42cae36600c6d95d48fddc50fc2fb10b2fdf4f6             2665 main/binary-amd64/Packages.gz
+ d7b26975ec0ac7ce646bae84915db2f0254660fe             6025 main/binary-amd64/Packages
+ 9f10377ce6d48de0d207bd1f5aee143241036ed9             2666 main/binary-amd64/Packages.gz
 SHA256:
- 51cc793bef28896fc7e32624bcf7717d7a0b509561c9d0f914e85fad5535d3b1             5989 main/binary-amd64/Packages
- 6a19ffdc5078ca5b0fb75356ce5655eb5cd58e3b3e1a63745ae73ec48b47f6df             2665 main/binary-amd64/Packages.gz
+ 77cb3e5f56e6b3257e964f370509ea5cbd2e7417c4a620158848607716f2b285             6025 main/binary-amd64/Packages
+ 5b45ef0375d79927e8ea78d2d5788a9bfc9fd88773dd6bccfdc17c028d940a02             2666 main/binary-amd64/Packages.gz
 SHA512:
- 8eedd348b1355271d08fe10357c9075b8dcd7b1b4787d412bc9b56eb3d952634940b85533ee51368383f63ecc2b95f1692de443eda3ce7a590ff127a0613b560             5989 main/binary-amd64/Packages
- 8bf8d3efddfe6076539dc60454c2f149b8c0ba40e9ba48e269871da9ae1c1d705e44bf72e61fefef4965b860795a78633aac227339e7ef58dc9db869eac4a18b             2665 main/binary-amd64/Packages.gz
+ 7269e5a8017cd38abe52af054a6a850eb16f044d51402e49554b8b768cd540805435a30782961e9c9bab534d8a237d5d9b0a70f501c9b55337c1bf025cb5a8eb             6025 main/binary-amd64/Packages
+ c91f18a36e861e078912827fc077064517335ccb4c36371130719c1b423de5a65e5bd50dedad816379fa34f294471756f42e527403ffd8d2f5c2667988315543             2666 main/binary-amd64/Packages.gz

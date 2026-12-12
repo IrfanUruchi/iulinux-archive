@@ -1,33 +1,33 @@
 Package: iulinux-archive-keyring
 Architecture: all
-Version: 0.1~alpha1-3
+Version: 0.1~alpha1-4
 Priority: important
 Section: admin
 Maintainer: IULinux Project
-Filename: pool/main/iulinux-archive-keyring_0.1~alpha1-3_all.deb
-Size: 2948
-MD5sum: 3955bd381b609ed1a7c647c33caf2fb4
-SHA1: c2d7c8d51c776ca947f6918f44863d10698738b0
-SHA256: 8f9c53a9ea2b022322a276e7845d0833a5070eea97368d64cc6baccc847f3f97
-SHA512: bf100ebf527123cdb7ee3d50ad78fdc08598da95e01b61b2317b276b53482b4dd195d739c0334b5d9f9494dd761e27232e49cdc249f9db005a87fbc7e063c76f
+Filename: pool/main/iulinux-archive-keyring_0.1~alpha1-4_all.deb
+Size: 2950
+MD5sum: e188c5f3302729ea71b4cb0d819747f2
+SHA1: 6e4b54ec420bfe41829ea88e9868f7321c2dd51c
+SHA256: 3c951a8ac7b0c4ca0124090cc8b5c6b54d64adf519b1459c86e8f7971a72d858
+SHA512: 9f53a99ac5b9763f1123b79b416cd5faf6a81f48b146edad1f5ed729cfb6ebde007483e76fceae257c1c831c1a7ee21c6acf011d60cdd423dea97947ea3129c0
 Description: IULinux APT archive public signing keys
  Provides the public keyring used by APT to authenticate packages
  distributed through official IULinux repositories.
 
 Package: iulinux-desktop
 Architecture: all
-Version: 0.1~alpha1-47
+Version: 0.1~alpha1-56
 Priority: important
 Section: kde
 Maintainer: IULinux Project
 Pre-Depends: python3
-Depends: fwupd, plasma-discover, plasma-discover-backend-fwupd, unattended-upgrades, sddm, kwin-wayland, layer-shell-qt, plasma-desktop, plasma-workspace, ptyxis, resources, switcheroo-control, pkexec, xdg-terminal-exec, power-profiles-daemon, python3-dbus, python3-gi, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, python3-pyside6.qtquickcontrols2, qml6-module-org-kde-kirigami, qml6-module-org-kde-plasma-plasma5support, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, cifs-utils, kde-spectacle, pulseaudio-utils, packagekit, appstream, gir1.2-appstream-1.0, kde-config-screenlocker, kscreen, plasma-integration, kde-style-breeze, xdg-desktop-portal, xdg-desktop-portal-kde, kde-config-gtk-style, breeze-gtk-theme, ark
-Filename: pool/main/iulinux-desktop_0.1~alpha1-47_all.deb
-Size: 13629664
-MD5sum: 7be455dee5e4fd8701dd7c401a39c0cb
-SHA1: 5b34fc9c1a622cc59784ef3fc51507bc30a39ec7
-SHA256: 4bfe66c96ac340fbec636dd1bcd0a96e8ce428e732ea276412cd2586dd734ec1
-SHA512: 68a696612c32b8bf2e1f190dd47f5dddbc47dff67a36414cca6a5677f04b4d7e2c64f3ffd17fe7f8ab36e7e70c5a39e25c73da74317819e9a9834190ba0700b3
+Depends: iulinux-update (>= 0.1~alpha1-3), fwupd, plasma-discover, plasma-discover-backend-fwupd, unattended-upgrades, sddm, kwin-wayland, layer-shell-qt, plasma-desktop, plasma-workspace, ptyxis, resources, switcheroo-control, pkexec, xdg-terminal-exec, power-profiles-daemon, python3-dbus, python3-gi, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, python3-pyside6.qtquickcontrols2, qml6-module-org-kde-kirigami, qml6-module-org-kde-plasma-plasma5support, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, cifs-utils, kde-spectacle, pulseaudio-utils, packagekit, appstream, gir1.2-appstream-1.0, kde-config-screenlocker, kscreen, plasma-integration, kde-style-breeze, xdg-desktop-portal, xdg-desktop-portal-kde, kde-config-gtk-style, breeze-gtk-theme, ark
+Filename: pool/main/iulinux-desktop_0.1~alpha1-56_all.deb
+Size: 13637814
+MD5sum: 378aa391f1b475fc5de774f2b3d70293
+SHA1: efa57fb786d6cae0da30d449d24ed339690ea97f
+SHA256: e32325c19e1a507a5d60b0a5522d6c2cfc2933b2817fdf2df435edeeea877a22
+SHA512: a45776d30e53736871ce1bfefe9b9bcd31d88b1518e84a05da20ce5ccb40eae1a32db7edabc775217af16bbb4bdcf69c7557e65f371bc40753c0f7382a4a8b1b
 Description: IULinux desktop integration
  Provides the supported IULinux Plasma desktop integration, including the
  IULinux global theme and panel layout, desktop defaults, IULinux Settings,
@@ -36,52 +36,52 @@ Description: IULinux desktop integration
 
 Package: iulinux-release
 Architecture: all
-Version: 0.2~beta1-1
+Version: 0.2~beta2-1
 Priority: optional
 Section: admin
 Maintainer: IULinux Project
-Filename: pool/main/iulinux-release_0.2~beta1-1_all.deb
-Size: 1412
-MD5sum: 5a66dd3237dc370176f9e0dcf8050053
-SHA1: 4e617b1d8afec3db4c5601fcc6e5395f43fe3f2f
-SHA256: b2ad9daf2a343283d1984d0503a226f1141ae1deeb6b34f92127e648b5c3f65a
-SHA512: 55a09626aef0bbaa970cc8a1bc0f50ea96c1391fa4bf6186d301385f33b60fd9ca7d7775154ab01aca1f70f7cb3b9180d0674fad5014f8b86a2784517c41c2aa
+Filename: pool/main/iulinux-release_0.2~beta2-1_all.deb
+Size: 1410
+MD5sum: 21c6ceec209c28a44c67258898cf20ae
+SHA1: d4a19cf0842167a3ac9b45e35b86e1ee39d0934b
+SHA256: db53916de67fc2091dd3153cae11d86b396bcc1ac16aef8e0b363f1dfc8814e5
+SHA512: 66e7a1f029ab213a6131060d919245347428fb83b0f2e440660829acf88ab03dc549f6c3a831f6a01b444afa02d308b0a09950d8bec3e36b7f0e3cfce87de9de
 Description: IULinux release identity and update channel metadata
  Provides the installed IULinux release version, channel, and Ubuntu base
  information used by IULinux system and update tooling.
 
 Package: iulinux-repository
 Architecture: all
-Version: 0.1~alpha1-1
+Version: 0.1~alpha1-2
 Priority: important
 Section: admin
 Maintainer: IULinux Project
-Depends: iulinux-archive-keyring (>= 0.1~alpha1-2)
-Filename: pool/main/iulinux-repository_0.1~alpha1-1_all.deb
-Size: 812
-MD5sum: 0ac8297d1c4c211035809a83083d5184
-SHA1: 3651ed7666970ac57512e6baff988e98f99ed35b
-SHA256: f7aa256d86711a0e5a5b1ec220844f2f80d5fe47b363277d4c68a1094d1a60d7
-SHA512: a2bd0e92c750f3f082ca87daa2fb00471506e6628f3c13569a22486352043cb6417cd8e6e2df6a1d83adda43220b58c405fa5b514e5b7a345df766b0f7822c84
+Depends: python3, iulinux-archive-keyring (>= 0.1~alpha1-3)
+Filename: pool/main/iulinux-repository_0.1~alpha1-2_all.deb
+Size: 2838
+MD5sum: 497dac783aef8c765cd5facd9b8f93ed
+SHA1: 5d5258734a73aed4a0b0452bd318ccec6dc9dde6
+SHA256: 6e65001bd52799f1db6ea94cae9fd9eac4921f2dd594332d9eb18ef59d9af18b
+SHA512: cce8b5a15cd83cfd567115cf4aa8aba4eac8849a8f8b92f8d270f518d966190cc3e48b89ec5644a0a7c53444fa61ee72079a419d7750d53587044d5dc934c0c4
 Description: IULinux official APT repository configuration
  Provides the authenticated APT source configuration used to receive
  official IULinux system and application updates.
 
 Package: iulinux-system
 Architecture: all
-Version: 0.2~beta1-1
+Version: 0.2~beta2-1
 Priority: important
 Section: metapackages
 Maintainer: IULinux Project
-Depends: iulinux-release (>= 0.2~beta1-1), iulinux-update (>= 0.1~alpha1-2), iulinux-repository (>= 0.1~alpha1-1), iulinux-archive-keyring (>= 0.1~alpha1-3), iulinux-desktop (>= 0.1~alpha1-47), python3, python3-dbus, python3-gi, pkexec, fwupd, finalrd, fdisk, openssl, file, rsync, git, tar, gzip, bzip2, xz-utils, zstd, zip, unzip, 7zip, libarchive-tools, cryptsetup, libfuse2t64, gnupg
+Depends: iulinux-release (>= 0.2~beta2-1), iulinux-update (>= 0.1~alpha1-3), iulinux-repository (>= 0.1~alpha1-2), iulinux-archive-keyring (>= 0.1~alpha1-4), iulinux-desktop (>= 0.1~alpha1-56), python3, python3-dbus, python3-gi, pkexec, fwupd, finalrd, fdisk, openssl, file, rsync, git, tar, gzip, bzip2, xz-utils, zstd, zip, unzip, 7zip, libarchive-tools, cryptsetup, libfuse2t64, gnupg
 Breaks: iulinux-desktop (<< 0.1~alpha1-27)
 Replaces: iulinux-desktop (<< 0.1~alpha1-27)
-Filename: pool/main/iulinux-system_0.2~beta1-1_all.deb
-Size: 25540
-MD5sum: aa4f889c5e919ddc402a7128916f9a36
-SHA1: 1bc3af6365cee6530f4ba4d0ba0fbd9a7424667f
-SHA256: 756a3c89942935e71dc2b6d14b56b4030a260b6e6cc928c48773d8816e5e6f70
-SHA512: ab8eda674e79862e74ff72840426a6a420deba70fee749c01d9e3db75da8583259f196da3908a6b1c40cfeeb3e6e22a28da4547b41a514580bd88cdfa4e9c80b
+Filename: pool/main/iulinux-system_0.2~beta2-1_all.deb
+Size: 27814
+MD5sum: f4d21032cac3444ef7be878f550e3218
+SHA1: de0284e12c4c19204b57bb396d080a3eae3df1ba
+SHA256: 646f2f89460226dfcdbf5397d7430a481e1247f3086b481ce6bd7baa1befe8fe
+SHA512: a807c0351ec4448d11619907edbcc54f2dd453d8a552952ca7e32f7a0c671da8480032abb95e7b44b61bed3456a6fa18f439bf618e5c2f2554eed00a9a583340
 Description: IULinux supported system components
  Tracks the core IULinux components required for a supported installation.
  Upgrading this package allows existing installations to gain new mandatory
@@ -93,18 +93,18 @@ Description: IULinux supported system components
 
 Package: iulinux-update
 Architecture: all
-Version: 0.1~alpha1-2
+Version: 0.1~alpha1-3
 Priority: optional
 Section: admin
 Maintainer: IULinux Project
 Depends: apt, iulinux-release
-Filename: pool/main/iulinux-update_0.1~alpha1-2_all.deb
-Size: 1616
-MD5sum: a0b8fe579336e46e5883cb3a50eb078a
-SHA1: e901b10790260d2e6fceeb931f88335ed9a1e488
-SHA256: 525d27f731f10990cf3811084a0b84f925ee3ede1bd9b39175ae0be3e064d994
-SHA512: 1273f2981c849c902feab0869a3a25e95b01aaa07f015ba086f69c9c9a276232141d757b7e73f548259b67f6e407bf81217a4c7091c0c9d36eac8c60293b1b64
+Filename: pool/main/iulinux-update_0.1~alpha1-3_all.deb
+Size: 1722
+MD5sum: 6f6a2e01baa2e9c6e4fa5d92b095acb5
+SHA1: 537d8f0e9b414b6b9fb0d0e66c649d714b5c8d13
+SHA256: b645617ab2d1d47c286e5bae48a61790b8d58ac8008a4c0bf89cc5c9c7365f28
+SHA512: c8e5d7a432ee2c83469051e830a2131e883b995710357db58a2d405aa4935e7e9780cc4676cbe80c99949203e4d44ddc54ec815aea7c0389b03b97d7c744c290
 Description: IULinux system update command
- Provides a thin IULinux interface over the standard APT update and
- full-upgrade workflow, rejecting package-removal transactions.
+ Provides a non-removal APT upgrade workflow with strict metadata refresh
+ and a separate advisory full-upgrade simulation.
 
