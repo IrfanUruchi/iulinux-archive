@@ -16,18 +16,18 @@ Description: IULinux APT archive public signing keys
 
 Package: iulinux-desktop
 Architecture: all
-Version: 0.1~alpha1-56
+Version: 0.1~alpha1-57
 Priority: important
 Section: kde
 Maintainer: IULinux Project
 Pre-Depends: python3
 Depends: iulinux-update (>= 0.1~alpha1-3), fwupd, plasma-discover, plasma-discover-backend-fwupd, unattended-upgrades, sddm, kwin-wayland, layer-shell-qt, plasma-desktop, plasma-workspace, ptyxis, resources, switcheroo-control, pkexec, xdg-terminal-exec, power-profiles-daemon, python3-dbus, python3-gi, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, python3-pyside6.qtquickcontrols2, qml6-module-org-kde-kirigami, qml6-module-org-kde-plasma-plasma5support, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, cifs-utils, kde-spectacle, pulseaudio-utils, packagekit, appstream, gir1.2-appstream-1.0, kde-config-screenlocker, kscreen, plasma-integration, kde-style-breeze, xdg-desktop-portal, xdg-desktop-portal-kde, kde-config-gtk-style, breeze-gtk-theme, ark
-Filename: pool/main/iulinux-desktop_0.1~alpha1-56_all.deb
-Size: 13637814
-MD5sum: 378aa391f1b475fc5de774f2b3d70293
-SHA1: efa57fb786d6cae0da30d449d24ed339690ea97f
-SHA256: e32325c19e1a507a5d60b0a5522d6c2cfc2933b2817fdf2df435edeeea877a22
-SHA512: a45776d30e53736871ce1bfefe9b9bcd31d88b1518e84a05da20ce5ccb40eae1a32db7edabc775217af16bbb4bdcf69c7557e65f371bc40753c0f7382a4a8b1b
+Filename: pool/main/iulinux-desktop_0.1~alpha1-57_all.deb
+Size: 13636878
+MD5sum: 6d8e66fc4ecedb8471332d6d6bc04a15
+SHA1: 4bb289e20fbec880274b4fb6cd0897a930b7f96c
+SHA256: 33f43ad81d76302e4942b858e5c3a7aa8252b4961169da55fcd08e0c9a13aeaa
+SHA512: 247e9f68f4222e78eb43a2fdca4ce5778fac9473ecaf3f9dc5cd3832a77eddbe50be329260f34af5fe6458c9a1713645d970122a02bec8b6d0d2eead0f09db4e
 Description: IULinux desktop integration
  Provides the supported IULinux Plasma desktop integration, including the
  IULinux global theme and panel layout, desktop defaults, IULinux Settings,

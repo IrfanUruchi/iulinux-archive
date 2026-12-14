@@ -4,35 +4,35 @@ Hash: SHA256
 Architectures: amd64
 Codename: resolute-alpha
 Components: main
-Date: Sat, 12 Dec 2026 14:14:51 +0000
+Date: Mon, 14 Dec 2026 12:21:26 +0000
 Label: IULinux
 Origin: IULinux
 Suite: alpha
 MD5Sum:
- d53df46dba475df1db8c63e256a832fb             6025 main/binary-amd64/Packages
- 38b41be52e86acfecba97d17a8cc8933             2666 main/binary-amd64/Packages.gz
+ 78637106407189fded3a376d2acf0f6a             6025 main/binary-amd64/Packages
+ a28a0ea1582951643a24e073490033ac             2665 main/binary-amd64/Packages.gz
 SHA1:
- d7b26975ec0ac7ce646bae84915db2f0254660fe             6025 main/binary-amd64/Packages
- 9f10377ce6d48de0d207bd1f5aee143241036ed9             2666 main/binary-amd64/Packages.gz
+ 5c1c7ef0c382204cb4762fe9dc724225eefa8c54             6025 main/binary-amd64/Packages
+ 35fc13bae66db2f32ae330d084bb610bc7aa7f5c             2665 main/binary-amd64/Packages.gz
 SHA256:
- 77cb3e5f56e6b3257e964f370509ea5cbd2e7417c4a620158848607716f2b285             6025 main/binary-amd64/Packages
- 5b45ef0375d79927e8ea78d2d5788a9bfc9fd88773dd6bccfdc17c028d940a02             2666 main/binary-amd64/Packages.gz
+ 5e6eeb92b10f944bbbf06531df79d31be89ce2238b1155018a0d78826729849f             6025 main/binary-amd64/Packages
+ 33e53d0e1dde1e718bd3b4fd264021e01b2ed6900c1903c4296d8473d35b8563             2665 main/binary-amd64/Packages.gz
 SHA512:
- 7269e5a8017cd38abe52af054a6a850eb16f044d51402e49554b8b768cd540805435a30782961e9c9bab534d8a237d5d9b0a70f501c9b55337c1bf025cb5a8eb             6025 main/binary-amd64/Packages
- c91f18a36e861e078912827fc077064517335ccb4c36371130719c1b423de5a65e5bd50dedad816379fa34f294471756f42e527403ffd8d2f5c2667988315543             2666 main/binary-amd64/Packages.gz
+ e7db458480f33a725347c7c5fd794803f8d7a9d0ced745493f018910c4eeee3d5775f0453ad0474ea8c18a692150b8cacd72da64f1c266e551ba1580be832fc9             6025 main/binary-amd64/Packages
+ 878f592d2606adc7206b7ca541df3362b15000a42e557c993c9e478c61e57f3c9736bf49db86828fec284ed57c2c4e1a4267d63b42f1e9b9474aab623baa1d6a             2665 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCAAdFiEEQGGMnWZCArhZ/LohCa/teZV2wusFAmsdWFoACgkQCa/teZV2
-wuslUw/8DrmQ6ZnNtlTxd04aSwr6J4HoKy+3rkNapOX8x7nPpF3L/YFzFg61Q5Ba
-dcvg+yRc6SWwL4FTdMFss039J1ssgFEtjfitbM1933bgsODDBsuH7i10KFcmSXIS
-5A77TsIzeQxl9X7L1vD31sbMRYpq7okZrPiRrAyvHqUjyrjlucm52MWmjoMGIWTh
-kqocgQAbpBz6vtVzW/H9b3yTrzHeyG3tWn7/oT4U+yRxhnmAlcNQfK0n3vdrnHpu
-BUuWNx9NugZIBd67fT4iQpXbnHzvCwH+TTFlX5FfIczpDO+6S/iZMIjhA2quIuZl
-ajrom8Qm4kVQLolnIDzxVpwGpPyn1NyZDEJL6jIZoX5xMrci3LrSKWa1gpnvoZhM
-nI1jEzi1MC4NxXJt9+nLub7xrxh4RPKKxSFiJchIvjgTogVNMVnuVX3cmys04Yxn
-ipQSSaOy3+0kn0JV4u56pWNJdIZQUI32oZ9fGAaJ5Ex2YYYTK760Gd/HhvIInhJe
-P8Grzfac6lFHmek1ZBODh6hi4MeTMFq1I73FC7ZtJPm0mMAvKhpNovZd91xnKWed
-Cioqie1ZplkFeMW0fz9zCVE2Mh6sTi1zNvqt9BcLEZN3s2GG06W7tRSInoGHa5+a
-rjR99yvB3De9D1K9L31p5Fd9G68Fn7vvdJ/Jflx1wGsh7xD0uhw=
-=e4En
+iQIzBAEBCAAdFiEEQGGMnWZCArhZ/LohCa/teZV2wusFAmsf30YACgkQCa/teZV2
+wuu4Ug//dMOb8x/16qNNSW9iSXrIxDn9KnZ1LsTCOC6gbmD1toLeFNVTP3vkRybP
+sUct3i8spvlXFpVmEfY3BdwfwXMg84Q9uUMxXg/zC4QV8S/FFMN5Id3Ep+SwAr3Z
+M8BcbtPjecZYVvSxLtKdL+WUSP7s+2Yz1QSaXKrruXsagdUzQ7GUqT8h290gecK+
+CxX2rsdTlJyCRBAfQKmiR6WFnjLZeOSH+OP7c43TkJjLPVii7GGB64AP0rv3LacE
+q590jxD8VxOMV6cU/rd0jTBgQ4lPA0Pble8CakvRWMUpDpqtJbPPhzk6Ncb2PBmM
+QSF4QCBH/bqva+mnzBC4R7SEhEQ3UYMjA8gy6mmu7wBr1HTjnFFpaNq29P6M4goQ
+fZEzz+UB68iC9ucr5sEaNPXyyedC9XNSR1f6GKLqw2jsZxLQ4T/PI4Ffa6Lf1My1
+UtyIxkmsrj3P4du9keOzhfEWvwAKNJyhDxv6gfXIJvGWXmvpi6q8yuSnZ8gESd1N
+MYcJt9e3XlTjYh5Kh2lLmSivAtLOyCXGU9KARKHHeriFzcsVAKqgjZWPlHDFTW1y
+XxqDkFJUgIGzAFlXlRmj6QQ3AtuOigjyD4SGDa+9PTuGmzq8AlOY+VfcTaxL5TGH
+BSQOmpTcYJGc/O6JkEjQnacoBPJE+C8+++ZYvC3uyAUN9a5bFNY=
+=XIIl
 -----END PGP SIGNATURE-----
